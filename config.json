@@ -1,0 +1,5 @@
+{
+  "nome_agente": "Agente-DIO",
+  "versao": "1.0",
+  "comandos": ["/ajuda", "/status", "/info"]
+}
